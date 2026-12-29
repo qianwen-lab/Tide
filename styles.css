@@ -796,3 +796,16 @@ input:focus,select:focus,textarea:focus{border-color:var(--lab-mid);box-shadow:0
 .weekly-review-card{padding:13px 14px}.weekly-core-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:9px}.weekly-core-grid>div{background:var(--lab-soft);border-radius:11px;padding:8px;min-width:0}.weekly-core-grid span,.weekly-core-grid em{display:block;font-size:9px;color:var(--muted);font-style:normal}.weekly-core-grid b{display:block;font-size:13px;color:var(--ink);margin:2px 0}.weekly-interpretation{font-size:12px;line-height:1.52;color:var(--ink);margin-top:10px}.weekly-next{font-size:11.5px;line-height:1.48;color:var(--muted);margin-top:7px}.weekly-next b{color:var(--lab-deep)}
 .trend-line-key{border-top:2.4px solid var(--lab-deep)!important}.chart .trend-line{fill:none;stroke:var(--lab-deep);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.chart .actual{opacity:.42;stroke-width:1.35}.chart .point{opacity:.72}
 @media(max-width:350px){.trend-value{font-size:30px}.trend-delta{font-size:10px}.core-signal{grid-template-columns:1fr;gap:6px}.binary-choices,.hunger-quick{justify-content:flex-start}.weekly-core-grid{gap:5px}.weekly-core-grid>div{padding:7px}.chart-heading-row .legend{gap:4px 5px}}
+.strip97{padding:12px 0 0;margin-top:12px;border-top:1px solid #e3ebe8;color:#13766e;font-size:13px;font-variant-numeric:tabular-nums}
+.strip97 svg{display:block;width:100%;cursor:crosshair;touch-action:pan-y}
+.strip97 text{fill:#57716e;font-size:10px}
+.week97 table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.week97 td,.week97 th{text-align:right;padding:9px 0;border-bottom:1px solid #e5ecec}
+.week97 td:first-child,.week97 th:first-child{text-align:left}
+.week97 td:last-child{font-weight:700;color:#176961}
+.week97 small,.week97 th:not(:first-child){color:#687982;font-weight:500;font-size:11px}
+.week97 .small{margin-top:10px}
+.week97 p{font-size:14px;line-height:1.5;margin-bottom:0}
+.signal-choice.energy.on{background:#13766e;color:white;border-color:#13766e}
+select[data-plan]{display:block;width:100%;font-size:16px;padding:8px;border:1px solid #dee6e4;border-radius:10px;color:inherit;background:white}
+.goal-record-row b{white-space:normal;overflow-wrap:anywhere}
